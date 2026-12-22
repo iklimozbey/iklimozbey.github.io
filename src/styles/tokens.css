@@ -1,0 +1,68 @@
+/*
+ * Palette: Soft Lavender & Deep Violet (Light-purple default)
+ * Unmistakable soft açık mor (lila-lavanta) with crisp 1px lines and deep-plum ink.
+ * Toggle to rich dark purple (koyu mor) via data-theme="dark".
+ */
+
+:root {
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Default — Açık Mor (Soft Lavender / Lilac) */
+  --bg: #e3d4f5;
+  --surface: #d7c3f0;
+  --card: #efe6fa;
+  --card-hover: #e1d1f4;
+  --border: #b398d6;
+  --border-strong: #6b469c;
+  --grid-line: rgba(58, 30, 96, 0.065);
+
+  --fg: #211136;
+  --fg-body: #331c50;
+  --fg-muted: #4f3573;
+  --fg-faint: #65498c;
+
+  --accent: #5f2ca3;
+  --accent-hover: #4c2087;
+  --accent-text: #562596;
+  --accent-soft: rgba(95, 44, 163, 0.12);
+  --on-accent: #faf7fd;
+
+  --media-bg: #d4bff0;
+
+  --nav-h: 3.75rem;
+  --container: 76rem;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --header-bg: rgba(227, 212, 245, 0.92);
+  --backdrop: rgba(30, 14, 52, 0.56);
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  /* Koyu Mor (Rich Deep Purple) */
+  --bg: #371c4f;
+  --surface: #43245e;
+  --card: #4e2b6e;
+  --card-hover: #5b347e;
+  --border: #764e9c;
+  --border-strong: #a780cc;
+  --grid-line: rgba(250, 247, 253, 0.06);
+
+  --fg: #faf7fd;
+  --fg-body: #ece4f6;
+  --fg-muted: #d8c8ec;
+  --fg-faint: #bea9d9;
+
+  --accent: #f7c948;
+  --accent-hover: #fbd86e;
+  --accent-text: #f7c948;
+  --accent-soft: rgba(247, 201, 72, 0.16);
+  --on-accent: #241036;
+
+  --media-bg: #29133c;
+
+  --header-bg: rgba(55, 28, 79, 0.94);
+  --backdrop: rgba(24, 10, 38, 0.8);
+  color-scheme: dark;
+}

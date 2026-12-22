@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="108" viewBox="0 0 1600 108">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F59A3B"/>
+      <stop offset="1" stop-color="#D96A14"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD9A8"/>
+      <stop offset="1" stop-color="#FFEBD2"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 1448 0; 0 0" keyTimes="0; 0.5; 1" dur="30s" repeatCount="indefinite"/>
+    <g transform="translate(75 0)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1 1; 1 1; -1 1; -1 1; 1 1" keyTimes="0; 0.499; 0.5; 0.999; 1" calcMode="discrete" dur="30s" repeatCount="indefinite"/>
+        <g transform="translate(-75 0)">
+          <ellipse cx="75" cy="106" rx="60" ry="4" fill="#000" opacity="0.15"/>
+          <g transform="translate(0 14)">
+            <animateTransform attributeName="transform" type="translate" values="0 14; 0 10; 0 14" dur="0.5s" repeatCount="indefinite"/>
+            <path d="M30,50 C8,52 0,32 12,12" fill="none" stroke="#E07B1D" stroke-width="9" stroke-linecap="round">
+              <animate attributeName="d" dur="0.6s" repeatCount="indefinite" values="M30,50 C8,52 0,32 12,12;M30,50 C12,56 -2,40 6,20;M30,50 C8,52 0,32 12,12"/>
+            </path>
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="35 50 60; -35 50 60; 35 50 60" dur="0.5s" repeatCount="indefinite"/>
+              <path d="M45,60 L55,60 L53.5,86 L46.5,86 Z" fill="#B9560F"/>
+              <ellipse cx="52" cy="88" rx="7" ry="4" fill="#E8A15A"/>
+            </g>
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="-35 100 60; 35 100 60; -35 100 60" dur="0.5s" repeatCount="indefinite"/>
+              <path d="M95,60 L105,60 L103.5,86 L96.5,86 Z" fill="#B9560F"/>
+              <ellipse cx="102" cy="88" rx="7" ry="4" fill="#E8A15A"/>
+            </g>
+            <path d="M26,50 C26,34 48,28 74,30 C96,31 112,36 118,48 C120,62 102,70 76,70 C48,70 26,66 26,50 Z" fill="url(#fur)"/>
+            <path d="M40,64 C58,72 92,72 108,62 C98,68 54,70 40,64 Z" fill="url(#belly)" opacity="0.9"/>
+            <g stroke="#A8480C" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.75">
+              <path d="M44,32 C46,40 46,46 43,52"/>
+              <path d="M58,30 C61,38 61,46 58,54"/>
+              <path d="M72,30 C75,38 75,46 72,55"/>
+              <path d="M86,31 C89,38 89,46 86,53"/>
+              <path d="M99,34 C101,39 101,45 98,50"/>
+            </g>
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="-35 40 60; 35 40 60; -35 40 60" dur="0.5s" repeatCount="indefinite"/>
+              <path d="M35,60 L45,60 L43.5,86 L36.5,86 Z" fill="#E07B1D"/>
+              <ellipse cx="42" cy="88" rx="7" ry="4" fill="#FFE2BF"/>
+            </g>
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="35 106 60; -35 106 60; 35 106 60" dur="0.5s" repeatCount="indefinite"/>
+              <path d="M101,60 L111,60 L109.5,86 L102.5,86 Z" fill="#E07B1D"/>
+              <ellipse cx="108" cy="88" rx="7" ry="4" fill="#FFE2BF"/>
+            </g>
+            <path d="M104,40 C110,28 120,24 128,28 L132,52 C122,58 110,56 104,50 Z" fill="url(#fur)"/>
+            <path d="M118,22 L121,4 L132,16 Z" fill="#E07B1D"/>
+            <path d="M136,16 L148,6 L150,24 Z" fill="#E07B1D"/>
+            <path d="M121,19 L122.5,9 L129,16 Z" fill="#F4A9A0"/>
+            <path d="M140,17 L146,11 L147,21 Z" fill="#F4A9A0"/>
+            <ellipse cx="134" cy="32" rx="18" ry="15" fill="url(#fur)"/>
+            <ellipse cx="142" cy="39" rx="9" ry="7" fill="#FFEBD2"/>
+            <g stroke="#A8480C" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8">
+              <path d="M134,18 L134,23"/>
+              <path d="M129,19 L130,24"/>
+              <path d="M139,19 L138,24"/>
+              <path d="M118,34 C121,35 123,36 125,38"/>
+            </g>
+            <ellipse cx="141" cy="30" rx="4.2" ry="3.6" fill="#B7D94A"/>
+            <ellipse cx="141.5" cy="30" rx="1.3" ry="3.2" fill="#1b1b1b"/>
+            <circle cx="140" cy="28.8" r="0.9" fill="#fff"/>
+            <path d="M149,35 L153,35 L151,38 Z" fill="#E58A8A"/>
+            <path d="M151,38 C151,42 148,43 146,42 M151,38 C151,42 154,43 156,41" stroke="#7a3a2a" stroke-width="1" fill="none" stroke-linecap="round"/>
+            <g stroke="#7a5a4a" stroke-width="0.9" stroke-linecap="round" opacity="0.9">
+              <path d="M148,38 L162,34"/>
+              <path d="M148,40 L163,41"/>
+              <path d="M148,41 L160,47"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
