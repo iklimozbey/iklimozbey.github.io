@@ -13,7 +13,7 @@ export function Experience({ t }: ExperienceProps) {
       <div className="wrap">
         <div className="section-bar">
           <div className="section-title-group">
-            <span className="section-idx">01</span>
+            <span className="section-idx">02</span>
             <h2 id="experience-heading" className="section-title">
               {t.title}
             </h2>

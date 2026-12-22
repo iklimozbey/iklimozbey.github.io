@@ -185,7 +185,7 @@ export function Projects({
         <div className="section-bar">
           <div>
             <div className="section-title-group">
-              <span className="section-idx">02</span>
+              <span className="section-idx">01</span>
               <h2 id="projects-heading" className="section-title">
                 {t.title}
               </h2>

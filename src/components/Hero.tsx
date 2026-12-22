@@ -12,12 +12,10 @@ export function Hero({ t, onOpenProject }: HeroProps) {
       <div className="wrap">
         <div className="hero-grid">
           <div className="hero-main">
-            <div>
+            <div className="hero-main__content">
               <p className="hero-main__kicker">{t.kicker}</p>
               <h1 className="hero-main__title">
-                Elif İklim
-                <br />
-                Özbey<span className="hero-main__dot">.</span>
+                Elif İklim Özbey<span className="hero-main__dot">.</span>
               </h1>
               <p className="hero-main__lead">{t.lead}</p>
             </div>
@@ -50,63 +48,56 @@ export function Hero({ t, onOpenProject }: HeroProps) {
             </div>
           </div>
 
-          <div className="hero-side">
-            {profile.avatarSrc ? (
-              <div className="hero-tile hero-tile--portrait">
-                <img src={profile.avatarSrc} alt={profile.fullName} />
+          <div className="hero-strip">
+            <a href="#experience" className="hero-tile hero-tile--wide hero-tile--link">
+              <div className="hero-tile__head">
+                <span className="status-pill">{t.internshipsLabel}</span>
+                <span className="hero-tile__link">
+                  {t.internshipsAction}
+                  <ArrowUpRight size={13} aria-hidden="true" />
+                </span>
               </div>
-            ) : (
-              <a href="#experience" className="hero-tile hero-tile--link">
-                <div className="hero-tile__head">
-                  <span className="status-pill">{t.internshipsLabel}</span>
-                  <span className="hero-tile__link">
-                    {t.internshipsAction}
-                    <ArrowUpRight size={13} aria-hidden="true" />
-                  </span>
-                </div>
-                <div>
-                  <p className="hero-tile__title">HAVELSAN · Jotform</p>
-                  <p className="hero-tile__sub">{t.internshipsSub}</p>
-                </div>
-              </a>
-            )}
+              <div className="hero-tile__body">
+                <p className="hero-tile__title">HAVELSAN · Jotform</p>
+                <p className="hero-tile__sub">{t.internshipsSub}</p>
+              </div>
+            </a>
 
-            <div className="hero-split">
-              <button
-                type="button"
-                className="hero-tile hero-tile--card hero-tile--link"
-                onClick={() => onOpenProject('atlas')}
-              >
-                <div className="hero-tile__head">
-                  <span className="mono-label">{t.nowLabel}</span>
-                  <span className="hero-tile__link">
-                    <ArrowUpRight size={13} aria-hidden="true" />
-                  </span>
-                </div>
-                <div>
-                  <p className="hero-stat">{t.nowTitle}</p>
-                  <p className="hero-tile__sub">{t.nowSub}</p>
-                </div>
-              </button>
-              <div className="hero-tile hero-tile--card">
-                <span className="mono-label">{t.focusLabel}</span>
-                <ul className="hero-list hero-list--muted">
-                  {t.focusItems.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
+            <button
+              type="button"
+              className="hero-tile hero-tile--card hero-tile--link"
+              onClick={() => onOpenProject('atlas')}
+            >
+              <div className="hero-tile__head">
+                <span className="mono-label">{t.nowLabel}</span>
+                <span className="hero-tile__link">
+                  <ArrowUpRight size={13} aria-hidden="true" />
+                </span>
               </div>
+              <div className="hero-tile__body">
+                <p className="hero-stat">{t.nowTitle}</p>
+                <p className="hero-tile__sub">{t.nowSub}</p>
+              </div>
+            </button>
+
+            <div className="hero-tile hero-tile--card">
+              <span className="mono-label">{t.focusLabel}</span>
+              <p className="hero-focus">{t.focusItems.join(' · ')}</p>
             </div>
 
-            <div className="hero-split">
-              <a href="#projects" className="hero-tile hero-tile--link">
+            <a href="#projects" className="hero-tile hero-tile--link">
+              <div className="hero-tile__head">
                 <span className="mono-label">{t.projectsLabel}</span>
-                <span className="hero-stat">{t.projectsValue}</span>
-              </a>
-              <div className="hero-tile">
-                <span className="mono-label">{t.locationLabel}</span>
-                <span className="hero-stat">{t.locationValue}</span>
+                <span className="hero-tile__link">
+                  <ArrowUpRight size={13} aria-hidden="true" />
+                </span>
               </div>
+              <span className="hero-stat">{t.projectsValue}</span>
+            </a>
+
+            <div className="hero-tile">
+              <span className="mono-label">{t.locationLabel}</span>
+              <span className="hero-stat">{t.locationValue}</span>
             </div>
           </div>
         </div>

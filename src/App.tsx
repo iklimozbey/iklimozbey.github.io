@@ -9,7 +9,7 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { ProjectDrawer } from './components/ProjectDrawer';
 
-const SECTION_IDS = ['experience', 'projects', 'about', 'contact'] as const;
+const SECTION_IDS = ['projects', 'experience', 'about', 'contact'] as const;
 
 function getInitialTheme(): 'dark' | 'light' {
   if (typeof document !== 'undefined') {
@@ -133,13 +133,13 @@ export function App() {
 
       <main id="main-content">
         <Hero t={t.hero} onOpenProject={handleOpenProject} />
-        <Experience t={t.experience} />
         <Projects
           t={t.projects}
           activeIndex={activeProjectIndex}
           onChangeIndex={setActiveProjectIndex}
           onOpenProject={handleOpenProject}
         />
+        <Experience t={t.experience} />
         <About t={t.about} projects={t.projects.items} onOpenProject={handleOpenProject} />
         <Contact t={t.contact} />
       </main>

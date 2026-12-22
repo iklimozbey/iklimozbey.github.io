@@ -12,8 +12,8 @@ interface HeaderProps {
 }
 
 const NAV_ITEMS = [
-  { id: 'experience', num: '01', key: 'experience' },
-  { id: 'projects', num: '02', key: 'projects' },
+  { id: 'projects', num: '01', key: 'projects' },
+  { id: 'experience', num: '02', key: 'experience' },
   { id: 'about', num: '03', key: 'about' },
   { id: 'contact', num: '04', key: 'contact' },
 ] as const;
